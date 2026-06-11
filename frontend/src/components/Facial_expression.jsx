@@ -63,7 +63,7 @@ export default function FacialExpression() {
           
           try {
             console.log(`Fetching songs for new mood: ${topMood[0]}`);
-            const response = await axios.get(`http://localhost:3000/song?mood=${topMood[0]}`);
+            const response = await axios.get(`https://moody-player-1-eqmy.onrender.com/song?mood=${topMood[0]}`);
             
             // Final safety check: only update if the face hasn't changed moods again while waiting
             if (moodRef.current === topMood[0]) {
